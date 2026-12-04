@@ -1,4 +1,124 @@
-# Business Model
+# FY27 Q2 Information
+
+**Date:** 19 November 2026
+
+**No, the fundamental business model of KDDL has not changed** between the FY27Q1 and FY27Q2 information.
+
+The company continues to operate its dual-engine, vertically integrated model across its core verticals:
+* **Precision & Watch Components:** Contract manufacturing and export of watch dials, hands, appliqués, and bracelets, alongside precision stamped components via **Eigen** for automotive, aerospace, and electrical/EV sectors.
+* **Luxury Retail:** Forward-integrated retail distribution of luxury watches, certified pre-owned (CPO) timepieces, after-sales service, and luxury lifestyle adjacencies (Messika, RIMOWA) via listed subsidiary **Ethos Limited**.
+* **Packaging & Brand Ownership:** Luxury packaging via **Ornapac** and global horology brand revival via **Favre-Leuba** (Silvercity Brands AG).
+
+---
+
+### Key Operational Progress & Incremental Developments in FY27Q2
+While the strategic architecture remains unchanged, several operational advancements and tactical nuances were reported in Q2 FY27:
+
+1. **Preponement & Increase in Capex:** Due to accelerating traction in Eigen and watch components, planned FY27 standalone capex was increased from ~₹50 crore to **₹70–₹75 crore**.
+2. **Backward Integration Commissioning:** The in-house electroplating line for the Eigen division was formally commissioned, with customer sample approvals underway to initiate commercial supplies.
+3. **Retail Format Diversification at Ethos:** Ethos expanded its footprint to **106 boutiques across 35 cities** and introduced **Hour Studio**, an online retail format addressing the entry-to-accessible luxury segment (₹10,000–₹2 lakh).
+4. **Segmental Demand Divergence:** Dials and hands grew ~30% YoY and Eigen delivered ~50% revenue growth in H1 FY27, while the bracelet division experienced near-term export softness due to broader Swiss watch industry headwinds.
+5. **No Corporate Restructuring:** When asked during the Q2 earnings call about potential demergers or corporate restructuring to separate specific businesses, management affirmed that it prefers to maintain the integrated structure to preserve economies of scale and avoid the friction and overhead of business fragmentation.
+
+---
+
+### 1. Revenue Share Evolution: FY26 vs. FY27Q1 vs. FY27Q2
+
+The revenue mix across KDDL’s business segments has remained broadly consistent in structure, with **a slight uptick in the share of Precision & Watch Components** because manufacturing outpaced retail top-line growth in H1 FY27:
+
+* **Watch & Luxury Retail (Ethos):**
+  * **FY26:** Contributed **75.54%** of consolidated operational revenue (₹1,626.67 Cr out of ₹2,153.43 Cr).
+  * **FY27Q1:** Ethos reported consolidated revenue of **₹461.7 Cr**, which represented **~72.8%** of KDDL’s consolidated operational revenue (₹633.8 Cr).
+  * **FY27Q2:** Ethos delivered **₹498.9 Cr**, continuing at **~72.8%** of KDDL’s consolidated operational revenue (₹685.3 Cr). *(H1 FY27 consolidated revenue of ₹960.6 Cr represented ~72.8% of KDDL's ₹1,319.1 Cr total revenue)*.
+* **Precision & Watch Components (KDDL Standalone & Components):**
+  * **FY26:** Accounted for **23.38%** of consolidated revenue (₹503.39 Cr).
+  * **FY27Q1:** KDDL Standalone revenue reached **₹153.9 Cr**, representing **~24.3%** of consolidated revenue.
+  * **FY27Q2:** Standalone revenue expanded to **₹172.9 Cr** (+41.0% YoY), rising to **~25.2%** of consolidated operational revenue.
+  * *Reason for the shift:* The manufacturing business accelerated faster (+40.4% YoY in H1 FY27 standalone revenue) than retail (+31.6% YoY in H1 FY27 Ethos consolidated revenue), led by the **Eigen precision engineering division growing ~50% YoY** and **dials & hands growing ~30% YoY**.
+* **Ornamental Packaging (Ornapac / Others):**
+  * **FY26:** Contributed **1.08%** of revenue (₹23.21 Cr).
+  * **FY27Q1 & Q2:** Packaging revenue continued to track at **~1% to 2%** of the consolidated top line, growing **over 30% YoY in H1 FY27** on a small base.
+
+---
+
+### 2. Profitability and Margin Dynamic: PBT & Margin Contribution
+
+The premise that **Precision & Watch Components carries significantly higher margins and generates disproportionate profit** remains intact through FY27Q1 and FY27Q2:
+
+| Financial Metric | FY26 Full Year | FY27 Q1 | FY27 Q2 | H1 FY27 (Cumulative) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Manufacturing (Standalone) PBT** | ₹78.4 Cr *(Segment: ₹105.57 Cr)* | **₹26.2 Cr** | **₹29.3 Cr** *(+50.4% YoY)* | **₹55.6 Cr** *(+57.4% YoY)* |
+| **Manufacturing PBT Margin** *(on Total Income)* | 15.5% *(Segment: ~21.0%)* | **17.0%** | **16.8%** | **16.9%** |
+| **Retail (Ethos Consolidated) PBT** | ₹130.9 Cr *(Segment: ₹110.74 Cr)* | **₹39.1 Cr** | **₹39.4 Cr** *(+24.2% YoY)* | **₹78.5 Cr** *(+35.8% YoY)* |
+| **Retail PBT Margin** *(on Total Income)* | 7.9% *(Segment: ~6.8%)* | **8.2%** | **7.7%** | **8.0%** |
+| **Packaging (Ornapac) PBT** | *(₹3.16 Cr loss)* | Loss-making / ramp-up | **Turned PBT Positive** | Breakeven / inflection |
+| **KDDL Consolidated PBT** | **₹195.7 Cr** | **₹62.0 Cr** | **₹65.5 Cr** *(+39.5% YoY)* | **₹127.5 Cr** *(+40.3% YoY)* |
+
+#### Key Takeaways on Profitability:
+1. **Profit Multiplier Effect:** In FY27Q2, Standalone manufacturing generated **₹29.3 Cr of PBT from ₹172.9 Cr of revenue**, whereas Ethos retail generated **₹39.4 Cr of PBT from ₹498.9 Cr of revenue**. Manufacturing generates roughly **43% of the combined operational PBT pool while providing only ~25% of consolidated sales**.
+2. **EBITDA Margin Gap:** Standalone EBITDA margins stood at **22.6% in Q2 FY27 (23.2% in Q1 FY27)**, compared to Ethos consolidated EBITDA margins of **14.3% in Q2 FY27 (15.7% in Q1 FY27)**.
+3. **Turnaround in Packaging:** Ornapac achieved an important operational milestone by **recording positive PBT in Q2 FY27**, reversing the ₹3.16 Cr drag it had on consolidated FY26 results.
+4. **Impact of Ethos One-Off:** Ethos’s Q2 FY27 PBT was impacted by a **₹4.5 Cr one-time expenditure** for hosting the Grand Prix d’Horlogerie de Genève (GPHG) exhibition in Mumbai; without Ind AS 116, normalized Ethos PBT was ₹43.4 Cr in Q2 FY27 (₹42.2 Cr in Q1 FY27).
+
+---
+
+### Group 1 (Addressing Questions 1 & 2): Management Conference Call Commentary & Key Growth Triggers
+
+**Brief of Questions Addressed:** Capturing and classifying the 10 most critical management statements from the H1 FY27 conference call (bullish, optimistic, cautious, or bearish), alongside the principal growth triggers for Watch & Luxury Retail (Ethos) and Precision & Watch Components (KDDL Standalone/Eigen).
+
+#### 10 Key Management Statements & Classification
+1. *"The watch component business, dials and hands, we see a very encouraging performance during H1 of this fiscal year with revenue growth of approximately 30% YOY."* — Yashovardhan Sabu **[Bullish]**.
+2. *"The business [Eigen] has delivered close to 50% revenue growth in H1 FY27... reflecting strong demand from our export customers along with additional business opportunities from new customers."* — Yashovardhan Sabu **[Bullish]**.
+3. *"We expect the positive profitability trend to continue through the remaining quarters of the year and in future years, supported by further revenue growth and better utilization of the existing operating base."* — Yashovardhan Sabu **[Bullish]**.
+4. *"During the year we will be spending in the range of around 70–75 crores for the CapEx... earlier plan was in the range of around Rs 50 crore. Now there is an increase of around Rs 15 to Rs 20 crore."* — Sanjeev Meson **[Bullish]**.
+5. *"Our medium-term goal continues to be in the range of 20 to 25% CAGR... We see considerable headroom in this business and remain confident about the medium and long-term growth prospects."* — Yashovardhan Sabu **[Optimistic]**.
+6. *"We believe that the loss this year [in Estima] will be significantly lower than last year... hoping that if everything goes right, perhaps next year will be the breakeven year."* — Yashovardhan Sabu **[Optimistic]**.
+7. *"As far as gross margin is concerned... it is almost completely due to the change in product mix. Inherently, Eigen has a slightly lower gross margin than the watch component business."* — Yashovardhan Sabu **[Cautious]**.
+8. *"If you start fragmenting businesses too much, the economies of scale, the economies of management teams... can fragment the businesses and think that restructuring is going to add value. It also adds cost."* — Yashovardhan Sabu **[Cautious]**.
+9. *"The bracelet business caters to international customers, and its performance during H1 FY27 was impacted by a relatively subdued demand environment in the export segment."* — Yashovardhan Sabu **[Bearish]**.
+10. *"For Estima, it's still challenging times."* — Yashovardhan Sabu **[Bearish]**.
+
+#### Key Growth Triggers Mentioned
+* **Watch & Luxury Retail (Ethos):**
+  * **Network Expansion & Same-Store Productivity:** Expansion to 106 boutiques across 35 cities with a targeted 3-year doubling to ~200 stores, accompanied by 15.3% Same-Store Sales Growth (SSSG) and an Average Selling Price (ASP) of ₹2.22 lakh in H1 FY27.
+  * **New Retail Formats:** Launch of *Hour Studio* (online format targeting the ₹10,000–₹2 lakh segment), with its first physical boutique scheduled to open this financial year.
+  * **Brand Exclusivity & Category Expansion:** Exclusive partnerships covering 72 brands, rollout of luxury travel boutiques (opening the 3rd exclusive Rimowa boutique in Bengaluru), and the TEPA trade agreement schedule phasing import duties to zero by 2031.
+  * **Turnaround of Silvercity / Favre-Leuba:** The brand turned PBT positive in Q2 FY27 and is tracking ahead of budget across 35+ countries.
+* **Precision & Watch Components (KDDL / Eigen):**
+  * **Capacity Preponement:** FY27 standalone capex expanded to ₹70–₹75 crore to meet accelerated export order intake.
+  * **In-House Plating Backward Integration:** Commissioning of the rack plating line at Unit 2A to capture finishing margins and reduce turnaround cycles, with commercial supply starting in 1–2 months.
+  * **Diversification into High-Growth Segments:** Scaling high-tolerance progressive stampings across Electric Vehicles (EV), Battery Energy Storage Systems (BESS), and aerospace across the US and Europe.
+
+---
+
+### Group 2 (Addressing Question 3): Ethos Boutiques — Footfall Metrics & Store Profitability
+
+**Brief of Question Addressed:** Disclosures regarding total footfall, repeat footfall percentages, and unit-level boutique profitability across Ethos's 106 boutiques.
+
+* **Footfall and Repeat Footfall:** The sources and conference call transcripts **do not disclose absolute footfall figures or repeat footfall percentages** for Ethos boutiques. Disclosures track customer metrics through Average Selling Price (ASP of ₹2.22 lakh in H1 FY27) and the share of Luxury and High Luxury sales (71% of total sales).
+* **Boutique Profitability & Economics:** Under Ind AS 108, Ethos reports as a single retail operating segment, so discrete P&L statements for individual store locations are not reported.
+  * At the aggregate level, retail operations generated **₹960.6 crore in revenue** (+31.6% YoY) and **₹78.5 crore in reported PBT** (+35.8% YoY) in H1 FY27.
+  * Store-level economics are reflected via a **Same-Store Sales Growth (SSSG) of 15.3%** across mature locations in H1 FY27.
+  * Newer stores undergo an initial **12-to-18-month gestation period** characterized by front-loaded lease rentals and staff onboarding expenses prior to achieving mature operating leverage.
+
+---
+
+### Group 3 (Addressing Questions 4 & 5): Eigen Division — Electrical Busbars & Facility Buildout Status
+
+**Brief of Questions Addressed:** Operational status of the electrical busbar segment, progress on the new Clean Energy & Aerospace facilities, and timelines for commercial go-live.
+
+* **Electrical Busbar Segment:**
+  * **Commercial Status:** Electrical busbars and flexible busbars are actively in production; management confirmed that these capabilities have been fully developed and are being utilized in live manufacturing programs.
+  * **Target End Markets:** Eigen focuses its busbar production primarily on **EV battery packs and Battery Energy Storage Systems (BESS)**.
+  * **Product Scope:** Management stated that while busbars have wide industrial applications, Eigen will remain focused on EV and BESS components where visibility is strong, and will not expand into full-cell contact systems.
+* **Eigen Facility Buildout & Go-Live Timeline:**
+  * **Existing Unit 1 Expansion:** Expanding space at the current Unit 1 facility in Bengaluru to accommodate larger manufacturing footprints.
+  * **Unit 2A Facility (Plating & Machining):** Located ~6 km from Unit 1; the backward integrated rack electroplating line is fully installed and machines have been relocated. Trial batches and customer sample submissions are underway, with **commercial supplies scheduled to go live within 1 to 2 months**.
+  * **Unit 2B Facility Buildout:** KDDL finalized the agreement for an adjacent plot to add further manufacturing capacity; this facility is scheduled to **become operational in the middle of the next financial year (mid-FY28)**.
+
+---
+
+# Business Model (Captures FY27Q1)
 
 ### **Overview of KDDL Limited’s Business Model**
 
